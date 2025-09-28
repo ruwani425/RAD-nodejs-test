@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "commonjs",
+    "outDir": "./dist",//type script code eka recompile wela hadena java script code eka tiyenne me folder eka atule
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true
+  }
+}
